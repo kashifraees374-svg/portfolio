@@ -96,7 +96,7 @@ export const projects = [
       "AI Matching",
     ],
     live: "",
-    github: "",
+    github: "https://github.com/kashifraees374-svg/ai-hr-recruitment",
   },
   {
     title: "AeroScan",
@@ -139,6 +139,7 @@ export const projects = [
     live: "https://my-uniassistant-website.vercel.app/",
     github: "https://github.com/kashifraees374-svg/my-uniassistant-website",
   },
+  
 ];
 
 export const education = [
