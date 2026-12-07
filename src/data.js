@@ -2,7 +2,12 @@
 export const profile = {
   name: "Muhammad Kashif",
   title: "AI/ML Engineer | Full-Stack Developer",
-  roles: ["AI/ML Engineer", "Full-Stack Developer", "Computer Vision Builder"],
+  roles: [
+    "AI/ML Engineer",
+    "Full-Stack Developer",
+    "Computer Vision Builder",
+    "Mobile App Developer",
+  ],
   location: "Pakistan",
   email: "m.kashif.ai.models@gmail.com",
   github: "https://github.com/kashifraees374-svg",
@@ -126,6 +131,13 @@ export const projects = [
     ],
     live: "",
     github: "",
+  },
+  {
+    title: "My-UniAssistant",
+    desc: "An AI-powered campus assistant for University of Swabi students, built with React and Vite. It has a Gemini 2.5 Flash chatbot guided by a detailed UoS knowledge base (programs, fees, admissions, exam calendar, scholarships, contacts), with multi-chat history and replies in English, Urdu or Pashto. It also includes a searchable, filterable announcements board with priority levels, plus a protected student dashboard.",
+    tags: ["React", "Vite", "Tailwind CSS", "Gemini API", "React Router"],
+    live: "https://my-uniassistant-website.vercel.app/",
+    github: "https://github.com/kashifraees374-svg/my-uniassistant-website",
   },
 ];
 
