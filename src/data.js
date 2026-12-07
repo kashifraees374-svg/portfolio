@@ -63,7 +63,7 @@ export const projects = [
     desc: "A local delivery startup platform serving nearby communities, with a responsive customer-facing website.",
     tags: ["React.js", "Tailwind CSS", "Firebase", "Responsive Design"],
     live: "https://khyber-quick.vercel.app/",
-    github: "",
+    github: "https://github.com/kashifraees374-svg/khyber-quick",
   },
   {
     title: "TOONIVERSE",
